@@ -436,18 +436,18 @@
  "vitreous-partners": [
   {
    "src": "images/vitreous-partners/01.webp",
-   "w": 795,
-   "h": 638
+   "w": 819,
+   "h": 418
   },
   {
    "src": "images/vitreous-partners/02.webp",
-   "w": 525,
-   "h": 939
+   "w": 819,
+   "h": 418
   },
   {
    "src": "images/vitreous-partners/03.webp",
-   "w": 819,
-   "h": 418
+   "w": 636,
+   "h": 462
   },
   {
    "src": "images/vitreous-partners/04.webp",
@@ -456,16 +456,6 @@
   },
   {
    "src": "images/vitreous-partners/05.webp",
-   "w": 819,
-   "h": 418
-  },
-  {
-   "src": "images/vitreous-partners/06.webp",
-   "w": 636,
-   "h": 462
-  },
-  {
-   "src": "images/vitreous-partners/07.webp",
    "w": 1600,
    "h": 1138
   }
@@ -565,50 +555,50 @@
  "agent-blueprint": [
   {
    "src": "images/agent-blueprint/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 755
   }
  ],
  "agent-memory-sprint": [
   {
    "src": "images/agent-memory-sprint/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 811
   }
  ],
  "agent-vitals": [
   {
    "src": "images/agent-vitals/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 637
   }
  ],
  "agent-wallet": [
   {
    "src": "images/agent-wallet/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "agentorchard": [
   {
    "src": "images/agentorchard/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 859
   }
  ],
  "agentic-diagnostic": [
   {
    "src": "images/agentic-diagnostic/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 893
   }
  ],
  "cmprssn-diagnostic": [
   {
    "src": "images/cmprssn-diagnostic/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "cmprssn-signal": [
@@ -628,8 +618,8 @@
  "clean-slate": [
   {
    "src": "images/clean-slate/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 897
   }
  ],
  "contact-enrichment": [
@@ -642,127 +632,127 @@
  "displacement-index": [
   {
    "src": "images/displacement-index/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "displacement-weather": [
   {
    "src": "images/displacement-weather/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "enough-gauge": [
   {
    "src": "images/enough-gauge/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 799
   }
  ],
  "geolayers": [
   {
    "src": "images/geolayers/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "health-records": [
   {
    "src": "images/health-records/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "lost-america": [
   {
    "src": "images/lost-america/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 882
   }
  ],
  "mycomaps": [
   {
    "src": "images/mycomaps/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "narrativedb": [
   {
    "src": "images/narrativedb/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 884
   }
  ],
  "proof-of-care": [
   {
    "src": "images/proof-of-care/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "relational-layers": [
   {
    "src": "images/relational-layers/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "rootbound": [
   {
    "src": "images/rootbound/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "rootwork": [
   {
    "src": "images/rootwork/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "sacred-compounds": [
   {
    "src": "images/sacred-compounds/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 892
   }
  ],
  "safespace": [
   {
    "src": "images/safespace/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "safety-net": [
   {
    "src": "images/safety-net/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 888
   }
  ],
  "signal-intelligence": [
   {
    "src": "images/signal-intelligence/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "spirittree-dashboards": [
   {
    "src": "images/spirittree-dashboards/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 888
   }
  ],
  "spirittree": [
   {
    "src": "images/spirittree/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 897
   }
  ],
  "spore": [
@@ -782,8 +772,8 @@
  "design-system-atlas": [
   {
    "src": "images/design-system-atlas/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 558
   }
  ],
  "landon-ridge": [
@@ -803,15 +793,15 @@
  "natural": [
   {
    "src": "images/natural/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "nrvana-ai": [
   {
    "src": "images/nrvana-ai/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "nrvana-literature": [
@@ -824,15 +814,15 @@
  "nrvana-site": [
   {
    "src": "images/nrvana-site/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "psychedelic": [
   {
    "src": "images/psychedelic/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 900
   }
  ],
  "regen-pioneers": [
@@ -845,15 +835,15 @@
  "studio-ai": [
   {
    "src": "images/studio-ai/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 876
   }
  ],
  "trad3wise": [
   {
    "src": "images/trad3wise/01.webp",
-   "w": 1200,
-   "h": 600
+   "w": 1440,
+   "h": 607
   }
  ],
  "trading-research-agent": [
@@ -866,8 +856,8 @@
  "cryptolumenati": [
   {
    "src": "images/cryptolumenati/01.webp",
-   "w": 1600,
-   "h": 900
+   "w": 1440,
+   "h": 758
   }
  ]
 }

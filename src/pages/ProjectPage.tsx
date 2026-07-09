@@ -4,6 +4,7 @@ import {
   getDiscipline,
   getProject,
   imagesFor,
+  linksFor,
   projectsByDiscipline,
 } from '../data/projects'
 import { asset, usePageMeta } from '../lib/meta'
@@ -22,6 +23,7 @@ export default function ProjectPage() {
   const prev = siblings[(idx - 1 + siblings.length) % siblings.length]
   const next = siblings[(idx + 1) % siblings.length]
   const images = imagesFor(project.slug)
+  const links = linksFor(project)
 
   return (
     <>
@@ -48,11 +50,11 @@ export default function ProjectPage() {
               <h5>Stack &amp; tools</h5>
               <p>{project.stack.join(' · ')}</p>
             </div>
-            {project.links && project.links.length > 0 && (
+            {links.length > 0 && (
               <div className="meta-cell">
                 <h5>Links</h5>
                 <ul>
-                  {project.links.map((l) => (
+                  {links.map((l) => (
                     <li key={l.url}>
                       <a className="text-link" href={l.url} target="_blank" rel="noreferrer">
                         {l.label} ↗

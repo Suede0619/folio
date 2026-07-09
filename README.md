@@ -27,6 +27,16 @@ Source imagery lives in the private `mercor` archive (not in this repo). `script
 python3 scripts/build-images.py
 ```
 
+For projects with a live deployment (see `liveUrls` in `src/data/projects.ts`), a headless-Chrome screenshot of the actual product replaces the GitHub social card. To refresh:
+
+```sh
+# 1. capture each liveUrls entry into /tmp/shots/<slug>.png (1440x900, headless Chrome)
+# 2. layer them onto the manifest, cropping trailing blank space:
+python3 scripts/apply-screenshots.py
+```
+
+Run `build-images.py` first if deck assets changed — it fully rewrites `images.json`, so `apply-screenshots.py` must run after it to re-layer the live captures.
+
 ## Docs
 
 - [`docs/PRD.md`](docs/PRD.md) — product spec: goals, IA, creative direction, standards

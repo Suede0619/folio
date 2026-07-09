@@ -132,12 +132,10 @@ SELECTIONS: dict[str, list[str]] = {
         f"{V2A}/Savoya/spread_p2.png",
     ],
     "vitreous-partners": [
-        f"{V2A}/Vitreous Partners/page8_asset_10.png",
-        f"{V2A}/Vitreous Partners/page8_asset_11.png",
         f"{V2A}/Vitreous Partners/page8_asset_01.png",
         f"{V2A}/Vitreous Partners/page8_asset_03.png",
-        f"{V2A}/Vitreous Partners/page8_asset_05.png",
         f"{V2A}/Vitreous Partners/page8_asset_06.png",
+        f"{V2A}/Vitreous Partners/page8_asset_05.png",
         f"{V2A}/Vitreous Partners/spread.png",
     ],
     "crypto-mondays": [

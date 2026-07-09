@@ -1086,8 +1086,68 @@ export const projects: Project[] = [
 
 const manifest = imageManifest as Record<string, ProjectImage[]>
 
+/**
+ * Live deployment URLs, discovered from the SpiritTree hub + repo homepages.
+ * The card/detail imagery for these projects is a real screenshot of the site
+ * below (not a GitHub social card). Merged ahead of each project's own links.
+ */
+export const liveUrls: Record<string, string> = {
+  'agent-vitals': 'https://vitals.spirittree.dev',
+  'agent-wallet': 'https://agentwallet.spirittree.dev',
+  'clean-slate': 'https://cleanslate.spirittree.dev',
+  'spirittree-dashboards': 'https://dashboards.spirittree.dev',
+  'agentic-diagnostic': 'https://diagnostic.spirittree.dev',
+  'displacement-weather': 'https://displacement.spirittree.dev',
+  'displacement-index': 'https://displacementindex.spirittree.dev',
+  'enough-gauge': 'https://enough.spirittree.dev',
+  'lost-america': 'https://lostamerica.spirittree.dev',
+  mycomaps: 'https://mycomaps.spirittree.dev',
+  narrativedb: 'https://narrativedb.spirittree.dev',
+  'proof-of-care': 'https://proofofcare.spirittree.dev',
+  rootwork: 'https://rootwork.spirittree.dev',
+  'sacred-compounds': 'https://sacredcompounds.spirittree.dev',
+  safespace: 'https://safespace.spirittree.dev',
+  'safety-net': 'https://safetynet.spirittree.dev',
+  agentorchard: 'https://agentorchard.dev',
+  'agent-blueprint': 'https://blueprint.spirittree.dev',
+  'signal-intelligence': 'https://signal.spirittree.dev',
+  'cmprssn-diagnostic': 'https://survey.spirittree.dev',
+  'health-records': 'https://health.spirittree.dev',
+  rootbound: 'https://postagefloral.spirittree.dev',
+  'agent-memory-sprint': 'https://sedim3nt.github.io/agent-memory-sprint/',
+  spirittree: 'https://spirittree.dev',
+  geolayers: 'https://geolayers.spirittree.dev',
+  'relational-layers': 'https://relational.spirittree.dev',
+  natural: 'https://natural-neon.vercel.app',
+  psychedelic: 'https://psychedelic-beige.vercel.app',
+  trad3wise: 'https://trad3wise.vercel.app',
+  'design-system-atlas': 'https://atomic.nrvana.com',
+  'nrvana-ai': 'https://ai.nrvana.com',
+  'studio-ai': 'https://studio.nrvana.com',
+  'nrvana-site': 'https://nrvana-site.vercel.app',
+  cryptolumenati: 'https://cryptolumenati.xyz',
+}
+
 export function imagesFor(slug: string): ProjectImage[] {
   return manifest[slug] ?? []
+}
+
+/** Effective link list: live deployment first (if any), then the project's own links, deduped by URL. */
+export function linksFor(project: Project): { label: string; url: string }[] {
+  const out: { label: string; url: string }[] = []
+  const seen = new Set<string>()
+  const live = liveUrls[project.slug]
+  if (live) {
+    out.push({ label: 'Visit live site', url: live })
+    seen.add(live.replace(/\/$/, ''))
+  }
+  for (const l of project.links ?? []) {
+    if (!seen.has(l.url.replace(/\/$/, ''))) {
+      out.push(l)
+      seen.add(l.url.replace(/\/$/, ''))
+    }
+  }
+  return out
 }
 
 export function projectsByDiscipline(d: Discipline): Project[] {
