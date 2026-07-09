@@ -27,7 +27,7 @@ SELECTIONS: dict[str, list[str]] = {
         "RUMI/sample-02-product-ui.png",
         "RUMI/sample-01-cover.png",
         "RUMI/sample-03-product-features.png",
-        "RUMI/sample-04-invitation.png",
+        # sample-04-invitation.png excluded: contains colleagues' personal contact info
     ],
     "raidguild": [
         "RaidGuild/website-screens_0000s_0000_c1.png",
