@@ -2,6 +2,12 @@
 
 **David Paul · Communications/Marketing & Design Expert**
 
+## Opening question
+
+**Tell us about your skills and why you’re right for this role.**
+
+“I’ve spent more than 25 years in brand, design, and client communications, and I run my own creative agency. I’m used to taking a brief and figuring out what the audience needs to know before I start writing or designing. For Tergar, I turned a capital campaign into a donor deck and fundraising materials that explained what gifts would support. For Rumi, I shaped the product story and designed the investor deck. At RaidGuild, I wrote brand guidelines that different contributors could use across marketing and recruitment. I bring that same judgment to AI evaluation. I check whether the work answers the brief, whether the claims and visuals hold up against the source, and what needs to change before a client could use it.”
+
 The invitation lists up to 28 minutes and a deadline of **December 10, 2026 at 7:09 p.m.** Check the time zone in the invitation or interview portal before scheduling your session.
 
 Your strongest examples are the **Tergar donor campaign** for audience and information design, the **Rumi investor deck** for positioning and narrative, and **RaidGuild’s public brand guidelines** for consistency across teams and channels. For AI evaluation, speak about your review method and use the hypothetical examples below. Keep confidential work at the level of “contract AI evaluation.”
