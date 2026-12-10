@@ -22,11 +22,11 @@ Practice each answer aloud in about a minute. For an experience question, name t
 
 “I start by asking who will read it and what they need to understand or decide. Then I check whether the lead states the point, whether the evidence appears where the reader needs it, and whether the requested action is clear. For a donor brief, I’d put the project and funding purpose near the top, explain what the funds support, and give the reader a clear next step. I’d move background down once it has served its purpose. After the structure works, I’d edit for sentence clarity, consistent terminology, and grammar.”
 
-### 2. Rewrite this line for a prospective donor. “We are uniquely positioned to catalyze transformational outcomes across our community.”
+### 2. How do you distinguish AI-generated content that needs substantive changes from content that only needs copyedits?
 
 **Model answer**
 
-“For a hypothetical retreat-center campaign, I’d write, ‘Help fund the first phase of the retreat center.’ That gives donors a concrete action and names what their gift supports. In the next sentence, I’d explain what Phase One covers using the approved campaign materials. I’d remove ‘uniquely positioned’ unless the organization can substantiate the comparison. I’d also check that the call to action matches the actual donation or inquiry process.”
+“I check the draft against the brief and the approved source material before editing sentences. If a fix changes what the audience would understand, believe, or do, I treat it as substantive. For example, if a donor appeal says gifts fund the entire retreat center when the brief limits the appeal to Phase One, I’d correct the claim and check the headline, body, and call to action for the same error. A missing qualifier or a lead that buries the main point can also require substantive editing. Once the message is accurate, complete, and useful to the audience, I copyedit for grammar, punctuation, wordiness, and consistency. Changing ‘in order to’ to ‘to’ is a copyedit because the meaning stays the same.”
 
 ### 3. How would you fact-check an AI-written report before a client sees it?
 
