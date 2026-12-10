@@ -2,6 +2,22 @@
 
 **David Paul · Communications/Marketing & Design Expert**
 
+## Three adaptable interview answers
+
+Answer the specific question in your first sentence, then use whichever example or approach fits.
+
+### If asked about your experience or how you made a decision
+
+“I start with what the audience needs to understand or decide. For the Tergar capital campaign, donors needed to see what their gifts would support. I structured the pitch deck around the funding priorities and used diagrams and gift-impact graphics to make them easier to follow. I carried the same message into the case for support and sponsorship materials. That’s how I approach communications work across formats. The level of detail changes with the format, and the underlying facts stay consistent.”
+
+### If asked how you would review or improve something
+
+“I’d start with the brief and the source material. I’d fix anything that changes what the reader understands or does, then polish the copy and layout. For example, if an AI draft says a feature is available to everyone when it’s still in a pilot, I’d correct the availability claim first. My feedback would identify where the error appears, point to the approved wording, and ask for the same correction in the headline, body, and call to action. Then I’d check the revision against the source.”
+
+### If asked about an unfamiliar task or an unclear brief
+
+“I’d clarify who the work is for, what decision it needs to support, and which source should govern the answer. If I were asked to turn a spreadsheet into a slide, I’d confirm which comparison matters and check the units and time period before designing the chart. If something material were still unclear, I’d flag the assumption and show a draft so the owner could correct it early. That gives us something concrete to discuss before I spend time polishing it.”
+
 ## Opening question
 
 **Tell us about your skills and why you’re right for this role.**
