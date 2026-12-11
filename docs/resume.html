@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>David Paul Résumé</title>
+<style>
+  :root {
+    --ink: #2b2b2b;
+    --mid: #555;
+    --light: #8a8a8a;
+    --rule: #d8d8d8;
+    --accent: #3a3a3a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    font-size: 9pt;
+    line-height: 1.42;
+  }
+  .page + .page { break-before: page; }
+  @media screen {
+    .page { max-width: 8.5in; margin-inline: auto; padding: 0.5in 46px; }
+  }
+  header { margin-bottom: 18px; }
+  h1 {
+    font-size: 25pt;
+    font-weight: 300;
+    letter-spacing: 9px;
+    text-transform: uppercase;
+    color: #444;
+  }
+  .subtitle {
+    font-size: 8.5pt;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--light);
+    margin-top: 6px;
+  }
+  .columns { display: flex; gap: 34px; }
+  .left { width: 29%; }
+  .right { width: 71%; }
+  h2 {
+    font-size: 10pt;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #444;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 5px;
+    margin: 16px 0 9px;
+  }
+  h2:first-child { margin-top: 0; }
+  .contact p, .left p { font-size: 8.5pt; color: var(--mid); margin-bottom: 5px; }
+  .contact a { color: var(--mid); text-decoration: none; }
+  .left .group { font-weight: 700; color: var(--ink); margin-top: 9px; margin-bottom: 2px; font-size: 8.5pt; }
+  .left .skills-line { font-size: 8.3pt; color: var(--mid); margin-bottom: 5px; line-height: 1.4; }
+  .edu-title { font-weight: 600; color: var(--ink); font-size: 9pt; }
+  .edu-detail { font-size: 8pt; color: var(--light); font-style: italic; }
+  .summary { font-size: 9pt; color: var(--mid); margin-bottom: 4px; }
+  .summary strong { color: var(--ink); }
+  .job { margin-bottom: 12px; page-break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-title { font-weight: 700; font-size: 9.5pt; text-transform: uppercase; letter-spacing: 0.4px; }
+  .job-dates { font-weight: 700; font-size: 8.5pt; white-space: nowrap; color: var(--mid); }
+  .job-org { font-size: 9pt; color: var(--mid); margin: 2px 0 5px; }
+  .job ul { padding-left: 13px; }
+  .job li { font-size: 8.6pt; color: var(--mid); margin-bottom: 3px; }
+  .job li strong { color: var(--ink); }
+  .earlier p { font-size: 8.4pt; color: var(--mid); margin-bottom: 4px; }
+  .earlier strong { color: var(--ink); }
+  .job:last-child { margin-bottom: 0; }
+  @page { size: letter; margin: 0.5in 46px 0.35in; }
+  @page :first { margin-top: 38px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>David Paul</h1>
+    <div class="subtitle">AI Consultant &nbsp;·&nbsp; Design Technologist &nbsp;·&nbsp; UX/UI Designer &amp; Front-End Developer</div>
+  </header>
+
+  <div class="columns">
+    <div class="left">
+      <h2>Contact</h2>
+      <div class="contact">
+        <p>stuart.paul@nrvana.com</p>
+        <p><a href="https://linkedin.com/in/stuartpaul">linkedin.com/in/stuartpaul</a></p>
+        <p><a href="https://github.com/Suede0619">github.com/Suede0619</a></p>
+        <p><a href="https://nrvana.com">nrvana.com</a></p>
+        <p><a href="https://spirittree.dev">spirittree.dev</a></p>
+        <p>Boulder, Colorado (remote)</p>
+      </div>
+
+      <h2>Skills</h2>
+      <p class="group">AI &amp; Agent Development</p>
+      <p class="skills-line">Claude / Claude Code, OpenAI / Codex, OpenRouter, OpenClaw. Multi-agent orchestration (8-agent production fleet). Agent config systems, subagents, skills, MCP. Prompt &amp; context engineering. LLM app dev (Vercel AI SDK). Agentic automation &amp; pipelines (Python). Retrieval, scoring &amp; knowledge-graph systems.</p>
+      <p class="group">Design</p>
+      <p class="skills-line">UX research, wireframing, user flows, prototyping. UI for web &amp; mobile. Design systems. Brand identity. Pitch decks &amp; information design. Figma, Sketch, Adobe CS, Midjourney.</p>
+      <p class="group">Development</p>
+      <p class="skills-line">Next.js 15, React 19, Astro, TypeScript, Tailwind. Supabase, Stripe. Node / Electron, Python. WordPress / PHP. HTML/CSS (Pug, Stylus). Git / GitHub, Vercel. On-chain (EAS, wagmi/viem, RainbowKit).</p>
+      <p class="group">Product &amp; PM</p>
+      <p class="skills-line">Product ownership, roadmap &amp; sprint management, agile process, user-feedback synthesis, client strategy &amp; relations.</p>
+      <p class="group">Web3</p>
+      <p class="skills-line">DAOs, NFTs, on-chain attestation, RaidGuild collective.</p>
+    </div>
+
+    <div class="right">
+      <h2>Summary</h2>
+      <p class="summary">
+        Designer-developer hybrid with 25+ years across brand, UX/UI, and front-end engineering. My current work focuses on applied AI. Founder of Nrvana, where I run an AI consulting practice on one principle:
+        <strong>accelerate humans with AI, never replace them.</strong> I build and operate a production fleet of
+        autonomous AI agents (OpenClaw on a dedicated Mac Mini, orchestrated by a primary agent, "Sedim3nt") that has
+        shipped 30+ live full-stack apps and tools, and I use Claude Code as a daily design, development, and
+        project-management partner. I manage projects and do hands-on work from the first conversation through research, branding, UI design, development, and delivery.
+      </p>
+
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="job-title">AI Consultant &amp; Multi-Agent Systems Builder</span>
+          <span class="job-dates">2025 – Present</span>
+        </div>
+        <p class="job-org">Nrvana AI · SpiritTree (remote)</p>
+        <ul>
+          <li>Run an AI consulting practice (ai.nrvana.com / studio.nrvana.com) that helps individuals, small businesses, and digital artists use AI to accelerate their own work.</li>
+          <li>Build and operate a production fleet of ~8 autonomous AI agents via OpenClaw on a dedicated Mac Mini, orchestrated by a primary agent ("Sedim3nt"); the fleet has shipped <strong>30+ live full-stack sites and tools</strong> under the SpiritTree brand.</li>
+          <li>Ship products end to end in Next.js 15 / React 19 / Astro with Supabase, Stripe, and on-chain integrations. Projects include agent infrastructure (Agent Vitals fleet-monitoring dashboard, Spore open-source agent-config library), AI-and-labor research tools (Displacement Index, the CMPRSSN field study, Safety Net), and reference/education platforms (MycoMaps, Rootwork, Sacred Compounds).</li>
+          <li>Build Python tools to poll and score about 100 sources across X, Bluesky, and RSS using local LLMs, enrich contact records, and publish Telegram content to a knowledge graph. On-chain work includes the Proof of Care attestation protocol on Base using EAS.</li>
+          <li>Productize the operational knowledge of running a real agent fleet (AgentOrchard marketplace; "Agent Memory Sprint" done-for-you engagements). Continuously adopt and stress-test the frontier toolset (Claude Code subagents &amp; skills, MCP, OpenAI/Codex) and turn it into shippable client work.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="job-title">Founder &amp; Creative Director</span>
+          <span class="job-dates">2001 – Present</span>
+        </div>
+        <p class="job-org">Nrvana Digital · Boulder, Colorado</p>
+        <ul>
+          <li>Initiate, develop, and nurture client relationships; discern pragmatic solutions delivered precisely and on time.</li>
+          <li>Create brand, messaging, and advertising strategy; design and produce logos, style guides, websites, and multimedia assets across a wide range of industries.</li>
+          <li>Build responsive, mobile-first, cross-browser websites; develop extensively in WordPress and, increasingly, modern JavaScript frameworks.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="job-title">Chief Design Officer &amp; Co-Founder</span>
+          <span class="job-dates">2025 – Present</span>
+        </div>
+        <p class="job-org">The Rumi App, Thrshld Inc. (remote)</p>
+        <ul>
+          <li>Co-founder and design lead for a native-iOS spiritual companion app built on the complete works of Rumi (25,000 verses).</li>
+          <li>Designed the full brand and design system and translated it into the iOS UI (daily-verse card, poetry/prose toggle, guided-journey flow); produced the investor pitch deck end to end.</li>
+          <li>Acted as PM / product owner: used Claude Code to track sprints, run the beta cycle, and synthesize user feedback into the roadmap. Shipped to private TestFlight beta.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+  <div class="columns">
+    <div class="left">
+      <h2>Education</h2>
+      <p class="edu-title">Bachelor of Arts</p>
+      <p style="font-size:8.5pt;color:var(--mid);">The University of Chicago</p>
+      <p class="edu-detail">Economics and Liberal Arts<br>Chicago, Illinois</p>
+      <p class="edu-title" style="margin-top:9px;">Continuous Professional Training</p>
+      <p class="edu-detail">AI &amp; agent tooling (Claude / Claude Code, OpenAI / Codex, OpenClaw), Marketing, UI &amp; Graphic Design, Front-End Code, Adobe Creative Suite, Web3 / Crypto / NFTs.</p>
+    </div>
+    <div class="right">
+      <div class="job">
+        <div class="job-head">
+          <span class="job-title">Brand Steward &amp; Web3 Product Designer</span>
+          <span class="job-dates">2022 – Present</span>
+        </div>
+        <p class="job-org">RaidGuild, Web3 Dev Collective (remote)</p>
+        <ul>
+          <li>Brand steward for a leading Ethereum design/dev DAO; built the brand, design system, and public design reference (brand.raidguild.org) from the ground up.</li>
+          <li>Designed the main marketing site and cohort recruitment funnel in Figma. Built both in React with Claude Code and deployed them via GitHub.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="job-title">Web Developer, UX/UI &amp; Brand Designer</span>
+          <span class="job-dates">2026</span>
+        </div>
+        <p class="job-org">Tergar Retreats (remote)</p>
+        <ul>
+          <li>Led discovery, IA, and the full WordPress build (main site + capital-campaign microsite + donation flow) for a Portugal retreat-center capital campaign.</li>
+          <li>Designed the donor pitch deck and campaign collateral (case for support, gift pyramid, naming package) as a single cohesive system; built with Figma and Claude Code.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="job-title">UI Designer &amp; Front-End Developer (Contract)</span>
+          <span class="job-dates">2016 – 2018</span>
+        </div>
+        <p class="job-org">Savoya / Groundwork · Dallas, Texas</p>
+        <ul>
+          <li>Maintained the Angular web app powering reservations, logistics, invoicing, and mapping for an executive ground-transportation company, on a 4-person dev team; wrote responsive front-end code in Pug and Stylus.</li>
+          <li>Designed a map-based control center and mobile apps in Sketch; built WordPress/PHP functionality (custom post types, XML import, smart search) on the public site.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="job-title">Visual Designer &amp; Front-End Developer</span>
+          <span class="job-dates">2011 – 2012</span>
+        </div>
+        <p class="job-org">Serge Media Corporation · Santa Monica, California</p>
+        <ul>
+          <li>On a 20-developer agile team, built six startups across film, fashion, social media, political, healthcare, and augmented reality; created wireframes, user flows, prototypes, and MVC front-end code. Served as project manager, leading meetings and organizing the team.</li>
+        </ul>
+      </div>
+
+      <h2>Earlier Roles in Art Direction &amp; Production</h2>
+      <div class="earlier">
+        <p><strong>Art Director &amp; Production Artist</strong>, Mightybytes Multimedia Agency, Chicago (1999–2001). Managed web and multimedia projects and produced motion graphics in After Effects, video, and Flash animation.</p>
+        <p><strong>Art Director &amp; Production Artist</strong>, Brann Blau Advertising Agency, Chicago (1997–1999). Handled print production and prepress in InDesign on a 30-person direct marketing team.</p>
+        <p><strong>Production Artist</strong>, LaSalle Partners, Chicago (1996–1997). Produced maps, schematics, and catalogs in Illustrator for commercial real estate.</p>
+        <p><strong>Field Operations Manager</strong>, Citizens for Larry McKeon, Chicago (1995–1996). Ran canvassing and phone banking for a successful Illinois House campaign; built an MS Access database matching voter rolls against phone data, appending 17,000 numbers in minutes.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
