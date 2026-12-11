@@ -48,7 +48,7 @@ Cross-discipline items live in exactly one discipline (no duplicates), chosen by
 Every project in the archive carries its own loud brand (RaidGuild's fantasy ochre, Rumi's midnight indigo, Tergar's lineage blue). The folio must therefore be a **quiet gallery frame** — confident, editorial, dark — that lets the work supply the color.
 
 - **Name concept:** *Suede* — tactile, warm, understated luxury.
-- **Palette:** near-black warm charcoal ground (`#141210`), ivory text (`#f2ede4`), suede-amber accent (`#c98a3d`), muted ash for secondary text. One accent, used sparingly.
+- **Palette:** deep navy ground (`#0A2540`), ivory text (`#f2ede4`), suede-amber accent (`#c98a3d`), muted ash for secondary text. One accent, used sparingly.
 - **Type:** Fraunces (display serif, high-contrast, warm) + Inter (UI/body). Fluid scale via `clamp()`.
 - **Layout:** generous whitespace, 12-col fluid grid, oversized display headings, small-caps meta labels, hairline rules.
 - **Motion (sparing, whimsical, `transform`/`transition`/`opacity` only):**

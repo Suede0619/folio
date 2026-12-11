@@ -7,7 +7,7 @@ Portfolio site for David Paul ("Suede"): 25+ years of brand, UX/UI, and front-en
 ## Stack
 
 - Vite + React 19 + TypeScript + React Router 7
-- Hand-written CSS design system (no framework) — Fraunces + Inter, warm-charcoal/ivory/amber
+- Hand-written CSS design system (no framework) — Fraunces + Inter, navy/ivory/amber
 - All content data-driven from `src/data/projects.ts` (copy) + `src/data/images.json` (generated image manifest)
 - Deployed to GitHub Pages via Actions on every push to `main` (SPA fallback via `404.html`)
 

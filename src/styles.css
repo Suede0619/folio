@@ -1,10 +1,10 @@
 /* ================================================================
    Suede — design system
-   Quiet gallery frame: warm charcoal, ivory, one amber accent.
+   Quiet gallery frame: deep navy, ivory, one amber accent.
    ================================================================ */
 
 :root {
-  --bg: #141210;
+  --bg: #0A2540;
   --bg-raised: #1c1916;
   --bg-card: #201c18;
   --ink: #f2ede4;
