@@ -8,7 +8,7 @@ export function ProjectCard({ project, eager = false }: { project: Project; eage
   const ratio = img ? Math.min(Math.max(img.w / img.h, 1.3), 1.91) : 1.6
   return (
     <Link to={`/work/${project.discipline}/${project.slug}`} className="card">
-      <div className="card-media" style={{ aspectRatio: `${ratio}` }}>
+      <div className="card-media" style={{ aspectRatio: `var(--card-preview-ratio, ${ratio})` }}>
         {img && (
           <img
             src={asset(img.src)}

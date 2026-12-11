@@ -13,6 +13,7 @@ export default function DisciplinePage() {
   if (!meta) return <NotFound />
 
   const all = projectsByDiscipline(meta.id)
+  const useTiers = meta.id !== 'product'
 
   return (
     <>
@@ -27,9 +28,9 @@ export default function DisciplinePage() {
       {meta.groups.map((group) => {
         const items = all.filter((p) => p.group === group)
         if (items.length === 0) return null
-        const featured = items.filter((p) => p.tier === 1)
-        const standard = items.filter((p) => p.tier === 2)
-        const compact = items.filter((p) => p.tier === 3)
+        const featured = useTiers ? items.filter((p) => p.tier === 1) : []
+        const gridItems = useTiers ? items.filter((p) => p.tier === 2) : items
+        const compact = useTiers ? items.filter((p) => p.tier === 3) : []
         return (
           <section className="group-block" key={group}>
             <div className="wrap">
@@ -47,10 +48,10 @@ export default function DisciplinePage() {
                   ))}
                 </div>
               )}
-              {standard.length > 0 && (
-                <div className="card-grid">
-                  {standard.map((p, i) => (
-                    <Reveal key={p.slug} delay={(i % 3) * 90}>
+              {gridItems.length > 0 && (
+                <div className={useTiers ? 'card-grid' : 'card-grid product-grid'}>
+                  {gridItems.map((p, i) => (
+                    <Reveal key={p.slug} delay={(i % (useTiers ? 3 : 2)) * 90}>
                       <ProjectCard project={p} />
                     </Reveal>
                   ))}
@@ -58,7 +59,7 @@ export default function DisciplinePage() {
               )}
               {compact.length > 0 && (
                 <Reveal className="compact-list" >
-                  <div style={{ marginTop: standard.length + featured.length > 0 ? '1.75rem' : 0 }}>
+                  <div style={{ marginTop: gridItems.length + featured.length > 0 ? '1.75rem' : 0 }}>
                     {compact.map((p) => (
                       <CompactRow key={p.slug} project={p} />
                     ))}

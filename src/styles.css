@@ -502,6 +502,42 @@ button {
   gap: clamp(1.25rem, 3vw, 2.25rem);
 }
 
+.product-grid {
+  --card-preview-ratio: 16 / 10;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+}
+
+.product-grid .card {
+  height: 100%;
+  container-type: inline-size;
+}
+
+.product-grid .card-media {
+  background: var(--bg-card);
+}
+
+.product-grid .card-media img {
+  object-fit: contain;
+  object-position: center;
+}
+
+.product-grid .card-body {
+  min-block-size: 12rem;
+}
+
+@container (max-width: 26rem) {
+  .product-grid .card-body {
+    min-block-size: 15rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .product-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr));
