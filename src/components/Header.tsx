@@ -14,8 +14,8 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="wrap">
-        <Link to="/" className="wordmark" aria-label="Stuart Paul — home">
-          Stuart Paul <em>— Suede</em>
+        <Link to="/" className="wordmark" aria-label="David Paul — home">
+          David Paul <em>— Suede</em>
         </Link>
 
         <button
@@ -44,7 +44,7 @@ export default function Header() {
           <NavLink to="/about" className="nav-link">
             About
           </NavLink>
-          <a className="nav-link" href={asset('Stuart-Paul-Resume-2026.pdf')} target="_blank" rel="noreferrer">
+          <a className="nav-link" href={asset('David-Paul-Resume-2026.pdf')} target="_blank" rel="noreferrer">
             Résumé
           </a>
           <a className="nav-link" href="mailto:stuart.paul@nrvana.com">

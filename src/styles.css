@@ -397,12 +397,13 @@ button {
 
 .hero-line {
   display: block;
-  overflow: hidden;
+  /* Extend the reveal mask beyond the line box for descenders and italic overhang. */
+  clip-path: inset(-0.3em);
 }
 
 .hero-line span {
   display: block;
-  transform: translateY(110%);
+  transform: translateY(calc(110% + 0.3em));
   animation: hero-rise 0.9s var(--ease) forwards;
   animation-delay: var(--d, 0s);
 }

@@ -54,7 +54,7 @@ export default function About() {
           <p className="kicker">About</p>
           <h1 className="display">Equal parts maker and manager.</h1>
           <p className="intro">
-            I'm Stuart Paul — "Suede" — a designer-developer hybrid in Boulder, Colorado,
+            I'm David Paul — "Suede" — a designer-developer hybrid in Boulder, Colorado,
             with 25+ years across brand, UX/UI, and front-end engineering, now building at
             the front edge of applied AI.
           </p>
@@ -113,7 +113,7 @@ export default function About() {
               </a>
               <a
                 className="btn ghost"
-                href={asset('Stuart-Paul-Resume-2026.pdf')}
+                href={asset('David-Paul-Resume-2026.pdf')}
                 target="_blank"
                 rel="noreferrer"
               >

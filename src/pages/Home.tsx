@@ -20,7 +20,7 @@ export default function Home() {
         <div className="wrap">
           <p className="kicker hero-line">
             <span style={{ ['--d' as string]: '0s' }}>
-              Stuart Paul · Designer, Developer, AI Consultant
+              David Paul · Designer, Developer, AI Consultant
             </span>
           </p>
           <h1 className="display">

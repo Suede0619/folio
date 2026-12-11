@@ -1,6 +1,6 @@
-# PRD — Stuart Paul / Suede Portfolio Site ("folio")
+# PRD — David Paul / Suede Portfolio Site ("folio")
 
-**Owner:** Stuart Paul ("Suede") · **Built by:** Claude (CEO / creative director / designer / production artist)
+**Owner:** David Paul ("Suede") · **Built by:** Claude (CEO / creative director / designer / production artist)
 **Repo:** github.com/Suede0619/folio · **Deploy:** GitHub Pages (`https://suede0619.github.io/folio/`)
 **Date:** July 2026
 
@@ -11,7 +11,7 @@
 One sentence: a portfolio that makes a prospective client think *"this person can take my problem from first conversation to shipped product — and it will look extraordinary."*
 
 - **Primary audience:** prospective clients (founders, small businesses, DAOs, nonprofits) and platforms vetting talent (Mercor recruiters).
-- **Primary action:** email Stuart (`stuart.paul@nrvana.com`) or visit a live property (nrvana.com, spirittree.dev).
+- **Primary action:** email David (`stuart.paul@nrvana.com`) or visit a live property (nrvana.com, spirittree.dev).
 - **Positioning:** *designer-developer hybrid, 25+ years deep, now operating at the front edge of applied AI* — the rare person who does brand, product UX, front-end code, **and** runs a production fleet of autonomous AI agents. Credibility comes from volume + range + recency: 60+ documented projects, 30+ live AI-shipped products.
 
 ## 2. What ships
@@ -69,7 +69,7 @@ Every project in the archive carries its own loud brand (RaidGuild's fantasy och
 
 ## 6. Copy standard
 
-Each project: **Hook** (≤ 12 words) · **Problem** (1–2 sentences, the client's actual situation) · **Solution** (2–3 sentences, what Stuart shipped and why it worked) · meta (role, stack, links). Factual, specific, zero fluff. Confidential client material (rates, cap tables, personal circumstances) never appears — per the source-archive rules.
+Each project: **Hook** (≤ 12 words) · **Problem** (1–2 sentences, the client's actual situation) · **Solution** (2–3 sentences, what David shipped and why it worked) · meta (role, stack, links). Factual, specific, zero fluff. Confidential client material (rates, cap tables, personal circumstances) never appears — per the source-archive rules.
 
 ## 7. Out of scope (v1)
 

@@ -1,6 +1,6 @@
-# folio — Stuart Paul / Suede portfolio
+# folio — David Paul / Suede portfolio
 
-Portfolio site for Stuart Paul ("Suede"): 25+ years of brand, UX/UI, and front-end work, plus a production fleet of autonomous AI agents. 63 projects across four disciplines.
+Portfolio site for David Paul ("Suede"): 25+ years of brand, UX/UI, and front-end work, plus a production fleet of autonomous AI agents. 63 projects across four disciplines.
 
 **Live:** https://suede0619.github.io/folio/
 
