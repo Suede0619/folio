@@ -497,43 +497,39 @@ button {
 /* ---------- cards ---------- */
 
 .card-grid {
+  --card-preview-ratio: 16 / 10;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(21rem, 100%), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: clamp(1.25rem, 3vw, 2.25rem);
 }
 
-.product-grid {
-  --card-preview-ratio: 16 / 10;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-auto-rows: 1fr;
-}
-
-.product-grid .card {
+.card-grid .card {
   height: 100%;
   container-type: inline-size;
 }
 
-.product-grid .card-media {
+.card-grid .card-media {
   background: var(--bg-card);
 }
 
-.product-grid .card-media img {
+.card-grid .card-media img {
   object-fit: contain;
   object-position: center;
 }
 
-.product-grid .card-body {
+.card-grid .card-body {
   min-block-size: 12rem;
 }
 
 @container (max-width: 26rem) {
-  .product-grid .card-body {
+  .card-grid .card-body {
     min-block-size: 15rem;
   }
 }
 
 @media (max-width: 40rem) {
-  .product-grid {
+  .card-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -625,71 +621,6 @@ button {
 
 .card:hover .card-cta .arrow {
   transform: translateX(4px);
-}
-
-/* compact rows (tier 3) */
-.compact-list {
-  border-top: 1px solid var(--line);
-}
-
-.compact-row {
-  display: grid;
-  grid-template-columns: 4.5rem 1fr auto;
-  align-items: center;
-  gap: 1.25rem;
-  padding: 1rem 0.25rem;
-  border-bottom: 1px solid var(--line-soft);
-  transition: background 0.25s var(--ease), padding-left 0.3s var(--ease);
-  border-radius: 6px;
-}
-
-.compact-row:hover {
-  background: rgba(242, 237, 228, 0.035);
-  padding-left: 0.75rem;
-}
-
-.compact-row .thumb {
-  width: 4.5rem;
-  aspect-ratio: 16/10;
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--bg-raised);
-}
-
-.compact-row .thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top;
-}
-
-.compact-row h4 {
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: var(--step-0);
-}
-
-.compact-row p {
-  font-size: var(--step--1);
-  color: var(--ink-faint);
-}
-
-.compact-row .arrow {
-  color: var(--accent);
-  transition: transform 0.25s var(--ease);
-}
-
-.compact-row:hover .arrow {
-  transform: translateX(4px);
-}
-
-@media (max-width: 560px) {
-  .compact-row {
-    grid-template-columns: 3.5rem 1fr;
-  }
-  .compact-row .arrow {
-    display: none;
-  }
 }
 
 /* ---------- discipline page ---------- */

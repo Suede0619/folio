@@ -19,7 +19,7 @@ One sentence: a portfolio that makes a prospective client think *"this person ca
 A fast, static, single-page-app portfolio:
 
 1. **Home** — hero (name, thesis, proof-stats), four discipline sections with featured work, about strip, contact.
-2. **Discipline pages (4)** — AI & Agent Systems · Product & UX Design · Brand & Identity · Web Engineering. Each opens with a positioning statement, then featured case studies, then a grouped grid of every project in that discipline.
+2. **Discipline pages (4)** — AI & Agent Systems · Product & UX Design · Brand & Identity · Web Engineering. Each opens with a positioning statement. Within each group, project cards appear two across, with featured work first. On phones, the cards stack.
 3. **Project pages (60+)** — one route per project: problem → solution copy, role/stack/links meta, image gallery.
 4. **About / Contact** — career narrative distilled from the résumé, downloadable PDF résumé, contact links.
 
@@ -39,7 +39,7 @@ Content is data-driven from one typed file (`src/data/projects.ts`). Every proje
 - **Brand & Identity** (`/work/brand`): RaidGuild ★, Logos & Brands, Delegate Match, Skungkwurks, 3D POAPs & Hype, POKT Network, MetaCamp, Crypto Mondays
 - **Web Engineering** (`/work/web`): Tergar Retreats ★, LiteracyPro, Savoya, Vitreous Partners, Nrvana AI, Studio AI, cryptoLumenati, Nrvana Site, Nrvana Literature
 
-★ = featured tier (large editorial cards + richest detail pages). Early-stage/minor items render as compact rows, honestly labeled — credibility requires not overselling scaffolds.
+★ marks featured projects. Early-stage projects carry a label describing their stage of development.
 
 Cross-discipline items live in exactly one discipline (no duplicates), chosen by what the work *proves*.
 

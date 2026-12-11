@@ -33,23 +33,3 @@ export function ProjectCard({ project, eager = false }: { project: Project; eage
     </Link>
   )
 }
-
-export function CompactRow({ project }: { project: Project }) {
-  const img = imagesFor(project.slug)[0]
-  return (
-    <Link to={`/work/${project.discipline}/${project.slug}`} className="compact-row">
-      <span className="thumb">
-        {img && (
-          <img src={asset(img.src)} alt="" width={img.w} height={img.h} loading="lazy" />
-        )}
-      </span>
-      <span>
-        <h4>{project.title}</h4>
-        <p>{project.hook}</p>
-      </span>
-      <span className="arrow" aria-hidden>
-        →
-      </span>
-    </Link>
-  )
-}

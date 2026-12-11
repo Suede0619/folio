@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom'
 import Reveal from '../components/Reveal'
-import { CompactRow, ProjectCard } from '../components/ProjectCard'
+import { ProjectCard } from '../components/ProjectCard'
 import { getDiscipline, projectsByDiscipline } from '../data/projects'
 import { usePageMeta } from '../lib/meta'
 import NotFound from './NotFound'
@@ -13,7 +13,6 @@ export default function DisciplinePage() {
   if (!meta) return <NotFound />
 
   const all = projectsByDiscipline(meta.id)
-  const useTiers = meta.id !== 'product'
 
   return (
     <>
@@ -26,11 +25,8 @@ export default function DisciplinePage() {
       </section>
 
       {meta.groups.map((group) => {
-        const items = all.filter((p) => p.group === group)
+        const items = all.filter((p) => p.group === group).sort((a, b) => a.tier - b.tier)
         if (items.length === 0) return null
-        const featured = useTiers ? items.filter((p) => p.tier === 1) : []
-        const gridItems = useTiers ? items.filter((p) => p.tier === 2) : items
-        const compact = useTiers ? items.filter((p) => p.tier === 3) : []
         return (
           <section className="group-block" key={group}>
             <div className="wrap">
@@ -39,33 +35,13 @@ export default function DisciplinePage() {
                   {group} <span className="count">{items.length}</span>
                 </h2>
               </Reveal>
-              {featured.length > 0 && (
-                <div className="feature-grid" style={{ marginBottom: '1.75rem' }}>
-                  {featured.map((p, i) => (
-                    <Reveal key={p.slug} delay={i * 100}>
-                      <ProjectCard project={p} />
-                    </Reveal>
-                  ))}
-                </div>
-              )}
-              {gridItems.length > 0 && (
-                <div className={useTiers ? 'card-grid' : 'card-grid product-grid'}>
-                  {gridItems.map((p, i) => (
-                    <Reveal key={p.slug} delay={(i % (useTiers ? 3 : 2)) * 90}>
-                      <ProjectCard project={p} />
-                    </Reveal>
-                  ))}
-                </div>
-              )}
-              {compact.length > 0 && (
-                <Reveal className="compact-list" >
-                  <div style={{ marginTop: gridItems.length + featured.length > 0 ? '1.75rem' : 0 }}>
-                    {compact.map((p) => (
-                      <CompactRow key={p.slug} project={p} />
-                    ))}
-                  </div>
-                </Reveal>
-              )}
+              <div className="card-grid">
+                {items.map((project, i) => (
+                  <Reveal key={project.slug} delay={(i % 2) * 90}>
+                    <ProjectCard project={project} />
+                  </Reveal>
+                ))}
+              </div>
             </div>
           </section>
         )

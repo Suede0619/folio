@@ -13,7 +13,7 @@ export interface Project {
   title: string
   discipline: Discipline
   group: string
-  /** 1 = featured case study, 2 = standard card, 3 = compact row */
+  /** Display order within a group. Tier 1 projects can also appear on the homepage. */
   tier: 1 | 2 | 3
   hook: string
   problem: string
