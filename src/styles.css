@@ -1,6 +1,6 @@
 /* ================================================================
    Suede — design system
-   Quiet gallery frame: deep navy, ivory, one amber accent.
+   Quiet gallery frame: deep navy, ivory, one gold accent.
    ================================================================ */
 
 :root {
@@ -10,8 +10,8 @@
   --ink: #f2ede4;
   --ink-dim: #a89f92;
   --ink-faint: #6f675c;
-  --accent: #c98a3d;
-  --accent-bright: #e3a95c;
+  --accent: #c09664;
+  --accent-bright: #dfba8e;
   --line: rgba(242, 237, 228, 0.12);
   --line-soft: rgba(242, 237, 228, 0.07);
 
@@ -372,7 +372,7 @@ button {
   height: 60vw;
   max-width: 900px;
   max-height: 900px;
-  background: radial-gradient(circle, rgba(201, 138, 61, 0.09) 0%, transparent 65%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 9%, transparent) 0%, transparent 65%);
   pointer-events: none;
 }
 
@@ -521,7 +521,7 @@ button {
 
 .card:hover {
   transform: translateY(-5px);
-  border-color: rgba(201, 138, 61, 0.4);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
   box-shadow: 0 22px 44px rgba(0, 0, 0, 0.35);
 }
 
@@ -807,7 +807,7 @@ button {
 
 .gallery figure:hover {
   transform: translateY(-4px);
-  border-color: rgba(201, 138, 61, 0.35);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
 }
 
 .gallery figure.wide {
@@ -926,7 +926,7 @@ button {
   width: 70vw;
   height: 50vw;
   max-width: 1000px;
-  background: radial-gradient(ellipse, rgba(201, 138, 61, 0.1) 0%, transparent 65%);
+  background: radial-gradient(ellipse, color-mix(in srgb, var(--accent) 10%, transparent) 0%, transparent 65%);
   pointer-events: none;
 }
 
